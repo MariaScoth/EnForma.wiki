@@ -1,8 +1,5 @@
 ### PROYECTO ENFORMA
 
-
-***
-
 ## Integrantes
 
 
