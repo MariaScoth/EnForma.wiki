@@ -1,9 +1,7 @@
 ### PROYECTO ENFORMA
 
-## Integrantes
+Integrantes
 
-
-***
 
 |NOMBRE|CORREO|
 |--|--|
