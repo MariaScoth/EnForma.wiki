@@ -1,4 +1,4 @@
-### PROYECTO ENFORMA
+PROYECTO ENFORMA
 
 Integrantes
 
